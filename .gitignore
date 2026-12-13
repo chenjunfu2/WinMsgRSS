@@ -1,0 +1,24 @@
+# 构建产物
+/x64/
+/WinMsgRSS/x64/
+/.vs/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.iobj
+*.ipdb
+
+# 运行时数据（便携模式：配置、历史、日志都在 exe 同级目录）
+/config.dat
+/config.bak
+/config.v*.bak
+/history.dat
+/history.bak
+*.corrupt-*
+/logs/
+
+# 本地内部交接文档，不入库
+/docs/handoff.md

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 由 LibraryDependencies.props 拷贝改写（需求 12.1）。
+     本项目零第三方依赖（需求 12.3）：这里不应出现任何 ProjectReference 或外部 include。
+     需要系统库时改 WinMsgRSS.vcxproj 的 AdditionalDependencies，不要在这里加库。 -->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Label="PropertySheets" />
+  <PropertyGroup Label="UserMacros" />
+</Project>

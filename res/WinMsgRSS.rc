@@ -1,0 +1,39 @@
+// WinMsgRSS.rc —— 版本信息与附加 manifest（需求 12.1）。
+// 本文件为 UTF-8，靠下面的 pragma 让 rc.exe 按 65001 解析中文字符串。
+#pragma code_page(65001)
+
+#include <windows.h>
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION     1,0,0,0
+ PRODUCTVERSION  1,0,0,0
+ FILEFLAGSMASK   0x3fL
+#ifdef _DEBUG
+ FILEFLAGS       0x1L
+#else
+ FILEFLAGS       0x0L
+#endif
+ FILEOS          0x40004L
+ FILETYPE        0x1L
+ FILESUBTYPE     0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName",      "WinMsgRSS"
+            VALUE "FileDescription",  "WinMsgRSS 无界面 RSS/Atom 通知器"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "WinMsgRSS"
+            VALUE "LegalCopyright",   "WinMsgRSS"
+            VALUE "OriginalFilename", "WinMsgRSS.exe"
+            VALUE "ProductName",      "WinMsgRSS"
+            VALUE "ProductVersion",   "1.0.0.0"
+            VALUE "Comments",         "单文件便携，配置与历史保存在 exe 所在目录"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
