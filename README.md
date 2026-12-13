@@ -98,9 +98,3 @@ msbuild WinMsgRSS.sln /p:Configuration=Release /p:Platform=x64
 ```
 
 产物为 `x64\Release\WinMsgRSS.exe`。
-
-## 许可
-
-[MIT License](LICENSE)。
-
-作者：[chenjunfu2](https://github.com/chenjunfu2)
